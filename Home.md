@@ -1,9 +1,6 @@
 Welcome to the doodle_telegram_bot description!
 
-**Prerequisites:**
-
-Python packages:
-* python 3.6
+WHAT YOU NEED: Python 3.6 and packages:
 * Flask 0.12.2
 * beautifulsoup4 4.6.0
 * lxml 4.1.1
