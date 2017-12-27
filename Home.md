@@ -10,7 +10,13 @@ Python packages:
 * python-telegram-bot 9.0.0
 * requests 2.18.4
 
-Account on [pythonanywhere](https://www.pythonanywhere.com/)
+Account on [pythonanywhere](https://www.pythonanywhere.com/) with enabled flask web app.
+
+CREDITS: I used examples found on GitHub to setup this project:
+
+https://github.com/sooyhwang/Simple-Echo-Telegram-Bot
+https://github.com/FollonSaxBass/python-telegram-bot-GAE
+Thanks for help!
 
 
 
